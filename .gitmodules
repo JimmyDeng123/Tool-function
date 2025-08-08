@@ -1,0 +1,3 @@
+[submodule "third_party/user_fiber"]
+	path = third_party/user_fiber
+	url = git@github.com:Storynow/user_fiber.git
