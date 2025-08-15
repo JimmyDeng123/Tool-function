@@ -1,0 +1,157 @@
+# -------------------------
+# CMake / build artifacts
+# -------------------------
+# common build dirs
+/build/
+/build-*/
+/out/
+/bin/
+/cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+Testing/
+CTestTestfile.cmake
+compile_commands.json      # 若你需要把 compile_commands.json 放入版本库，可注释掉此行
+rules.make
+
+# Ninja
+.ninja_log
+.ninja_deps
+.build.ninja
+
+# -------------------------
+# Compiled objects / libs / executables
+# -------------------------
+*.obj
+*.o
+*.lo
+*.la
+*.al
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# -------------------------
+# IDEs and editors
+# -------------------------
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj.user.*
+
+# CLion / IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Xcode
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+*.xcodeproj/
+DerivedData/
+build/Debug-*
+build/Release-*
+
+# Qt Creator
+*.pro.user*
+*.qbs.user*
+*.qrc.*
+
+# -------------------------
+# OS files
+# -------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# -------------------------
+# Temporary / backup files
+# -------------------------
+*~
+.*.swp
+*.swp
+*.swo
+*.tmp
+*.temp
+# Emacs
+\#*\#
+*.elc
+
+# -------------------------
+# Package managers / tooling
+# -------------------------
+# Conan
+.conan/
+conanbuildinfo*.txt
+conaninfo.txt
+conan.lock
+
+# vcpkg
+vcpkg_installed/
+vcpkg/
+
+# Hunter
+._build/
+_hunter/
+
+# CCache
+.ccache/
+
+# ctest / coverage
+coverage/
+*.gcno
+*.gcda
+*.gcov
+lcov-report/
+
+# CPack artifacts
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+*.7z
+*.pkg
+
+# -------------------------
+# Third-party / local libs
+# -------------------------
+third_party/
+external/
+vendor/
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Optional: keep certain build files (uncomment if you want them tracked)
+# -------------------------
+# !compile_commands.json
+!.vscode/

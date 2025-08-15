@@ -1,0 +1,11 @@
+system:
+  app_main:
+    version: 1.1.0
+    date: 2025-08-06 19:41:23
+    logdir: D:/forrest/logs
+    info: this frame is testing
+    type: debug
+    builder: dev
+
+  FIBER:
+    STACK_SIZE: 10240
