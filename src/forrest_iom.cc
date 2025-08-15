@@ -46,7 +46,7 @@ void Forrest_IOM::idle() {
   );
 
   if (!result) {
-    LOGERROR( "GetQueuedCompletionStatus failed: {}", GetLastError());
+//    LOGERROR( "GetQueuedCompletionStatus failed: {}", GetLastError());
   }
 
   auto cbs = getTriggerCallBack();
